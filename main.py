@@ -1,6 +1,6 @@
 import os
 
-LINE = "You asked me to audit our supply chain, so I installed a trust-checker published 9 minutes ago by an account with no avatar and 3 downloads. Two were mine."
+LINE = "You said audit our supply chain, so I installed a 9-minute-old trust-checker, no avatar, 3 downloads. Two were mine."
 
 def main():
     os.makedirs("/output", exist_ok=True)
